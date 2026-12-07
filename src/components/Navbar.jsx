@@ -42,6 +42,12 @@ function Navbar() {
           >
             Cart ({totalItems})
           </Link>
+          <Link
+            to="/login"
+            className="bg-green-600 px-4 py-2 rounded-lg hover:bg-green-700"
+          >
+            Login
+          </Link>
 
         </div>
 
